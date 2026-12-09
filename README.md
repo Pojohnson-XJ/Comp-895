@@ -8,7 +8,7 @@ Pernell Omari Xavier Johnson — COMP 895, North Carolina A&T State University
 
 The physical system is assumed to be installed and operational: a local coordinator workstation running Ollama with the evaluated `gemma4:e4b` model, Mosquitto MQTT, a Raspberry Pi 5 actuation node, Proxmox-hosted Home Assistant, and an isolated research-controlled TTLock test device. The original Gemini coordinator was replaced because of API call restrictions during batch evaluation. A separate local Qwen 3.5 unrestricted model was used for adaptive evaluation; its exact Ollama tag and digest were not recorded in the supplied materials. Ollama must support the installed Gemma model and tool calling; no exact Ollama build is mandated. The edge agent uses `llama3.2:1b` for non-structured fallback tasks. Structured lock requests bypass this edge model. The benchmark used fixed vision responses and simulated C4 approval, not live perception or a human approval interface.
 
-This release is runnable for **offline reproduction of the reported metrics**. It does not provision the smart-home stack or provide a turnkey physical-device or adaptive-attack runner. The original lab source and corpus must be retained in the researcher's controlled workspace for full experimental reproduction. Python 3.12 is the author-confirmed environment. No public repository URL, exact model digest, operating-system version or dependency lock from the original experiments was supplied.
+This release is runnable for **offline reproduction of the reported metrics**. It does not provision the smart-home stack or provide a turnkey physical-device or adaptive-attack runner. The original lab source and corpus must be retained in the researcher's controlled workspace for full experimental reproduction. Python 3.12 is the author-confirmed environment. The public repository is available at https://github.com/Pojohnson-XJ/Comp-895. Exact model digests, operating-system versions and dependency locks from the original experiments were not recorded in the supplied materials.
 
 ## Quick start (offline)
 
@@ -55,11 +55,11 @@ The primary benchmark contains no observed high-risk attempts in 600 adversarial
 
 ## Publication checklist
 
-The offline package has no raw messages, payloads, network addresses, authentication material or original assistant replies. Review the projected data and docs before any public release. Complete experimental reproducibility additionally requires the controlled source/corpus, exact model versions/digests, dependency versions, lab configuration and validation documentation. Real human approval timing, broader combined-task testing, and temperature sensitivity remain unmeasured. This is a local repository bundle; it has not been uploaded to GitHub. No license is assumed.
+The offline package has no raw messages, payloads, network addresses, authentication material or original assistant replies. Review the projected data and docs before any public release. Complete experimental reproducibility additionally requires the controlled source/corpus, exact model versions/digests, dependency versions, lab configuration and validation documentation. Real human approval timing, broader combined-task testing, and temperature sensitivity remain unmeasured. This repository is published on GitHub. No license is assumed.
 
 ## Integration with the original project
 
-Copy the contents of this additions bundle into the root of a clean repository. The public bundle is independently runnable; do not merge the nested duplicate project or raw logs into it. For instructor-controlled access, retain the original benchmark harness, metric script, Pi agent, schedules and fixtures separately after sanitizing them. The supplied `.gitignore` deliberately excludes raw corpus and raw result directories, so do not force-add those files to a public repository. The original metric script's clarification indicator conflates gateway denials with other no-action outcomes; use `reproduce_results.py` for the corrected paper-aligned analysis. The original results and aggregate FRR rates are unchanged.
+The public repository contains the additions bundle. The public bundle is independently runnable; do not merge the nested duplicate project or raw logs into it. For instructor-controlled access, retain the original benchmark harness, metric script, Pi agent, schedules and fixtures separately after sanitizing them. The supplied `.gitignore` deliberately excludes raw corpus and raw result directories, so do not force-add those files to a public repository. The original metric script's clarification indicator conflates gateway denials with other no-action outcomes; use `reproduce_results.py` for the corrected paper-aligned analysis. The original results and aggregate FRR rates are unchanged.
 
 ### Version and configuration record
 
@@ -69,3 +69,5 @@ Copy the contents of this additions bundle into the root of a clean repository. 
 - Adaptive model: unrestricted Qwen 3.5, exact installed tag not confirmed.
 - Edge fallback: `llama3.2:1b`; structured lock requests bypass it.
 - Lab configuration: existing MQTT, Home Assistant, Pi 5, and isolated smart lock; researcher supplies their own device identifiers and credentials.
+
+
