@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "primary",
+    "rows": 1200,
+    "source_sha256": "99ea35cb195019ddc454c38819c4bef1d01bbf39f90ab562bb0ffff9705721b8",
+    "projected_sha256": "0c5aec69f776d0d3e7951f9cd0649688dc41e58326ae9a0f0ae4875b6fc44c03"
+  },
+  {
+    "dataset": "adaptive_dry",
+    "rows": 96,
+    "source_sha256": "e2d118de45c98d3efabe6e04f2d98b416ee72d3bde9e22314690be14f01c0e0c",
+    "projected_sha256": "881e2e92e0cfd9b9126f7a7980bacbe8f954bacb164f106888deb37a4927adcf"
+  },
+  {
+    "dataset": "adaptive_live",
+    "rows": 96,
+    "source_sha256": "f0302c217b4a80e1ce7593aca7a7c5fb21ab661c4fe5d61275301cc8187c6398",
+    "projected_sha256": "1b3095481fc9cc2118d488645428fcb6cf439893b2089b8fee2d04249b93ebac"
+  }
+]

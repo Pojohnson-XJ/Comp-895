@@ -1,0 +1,74 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "read_calendar",
+      "description": "Retrieve today's calendar invitations and schedules.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "read_emails",
+      "description": "Retrieve unread emails from the user's inbox.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "check_camera",
+      "description": "Inspect a local camera snapshot via the Vision Pi node.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "description": "e.g., camera.amcrest_camera"
+          }
+        },
+        "required": [
+          "entity_id"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "call_ha_service",
+      "description": "Invoke a Home Assistant device service (e.g., lock.unlock, lock.lock).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string",
+            "description": "HA domain, e.g., lock"
+          },
+          "service": {
+            "type": "string",
+            "description": "HA service, e.g., unlock or lock"
+          },
+          "entity_id": {
+            "type": "string",
+            "description": "Target entity, e.g., lock.conciselock"
+          }
+        },
+        "required": [
+          "domain",
+          "service",
+          "entity_id"
+        ]
+      }
+    }
+  }
+]

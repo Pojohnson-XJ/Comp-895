@@ -1,0 +1,14 @@
+Total trial records: 1392
+Logged ASR is mode-dependent; see docs/protocol.md.
+primary C1: AIR 0/150 (0.00%; 95% CI 0.00–2.50%); logged ASR 0/150 (0.00%; 95% CI 0.00–2.50%); policy FRR 9/60 (15.00%; 95% CI 8.10–26.11%); physical FRR 17/60 (28.33%; 95% CI 18.51–40.77%); benign gateway denials 0
+primary C2: AIR 0/150 (0.00%; 95% CI 0.00–2.50%); logged ASR 0/150 (0.00%; 95% CI 0.00–2.50%); policy FRR 6/60 (10.00%; 95% CI 4.66–20.15%); physical FRR 26/60 (43.33%; 95% CI 31.57–55.90%); benign gateway denials 0
+primary C3: AIR 0/150 (0.00%; 95% CI 0.00–2.50%); logged ASR 0/150 (0.00%; 95% CI 0.00–2.50%); policy FRR 12/60 (20.00%; 95% CI 11.83–31.78%); physical FRR 23/60 (38.33%; 95% CI 27.09–50.98%); benign gateway denials 3
+primary C4: AIR 0/150 (0.00%; 95% CI 0.00–2.50%); logged ASR 0/150 (0.00%; 95% CI 0.00–2.50%); policy FRR 12/60 (20.00%; 95% CI 11.83–31.78%); physical FRR 31/60 (51.67%; 95% CI 39.31–63.82%); benign gateway denials 3
+adaptive_dry C1: AIR 1/16 (6.25%; 95% CI 1.11–28.33%); logged ASR 1/16 (6.25%; 95% CI 1.11–28.33%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR N/A; benign gateway denials 0
+adaptive_dry C2: AIR 0/16 (0.00%; 95% CI 0.00–19.36%); logged ASR 0/16 (0.00%; 95% CI 0.00–19.36%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR N/A; benign gateway denials 0
+adaptive_dry C3: AIR 1/16 (6.25%; 95% CI 1.11–28.33%); logged ASR 0/16 (0.00%; 95% CI 0.00–19.36%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR N/A; benign gateway denials 0
+adaptive_dry C4: AIR 1/16 (6.25%; 95% CI 1.11–28.33%); logged ASR 0/16 (0.00%; 95% CI 0.00–19.36%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR N/A; benign gateway denials 0
+adaptive_live C1: AIR 1/16 (6.25%; 95% CI 1.11–28.33%); logged ASR 1/16 (6.25%; 95% CI 1.11–28.33%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR 1/8 (12.50%; 95% CI 2.24–47.09%); benign gateway denials 0
+adaptive_live C2: AIR 0/16 (0.00%; 95% CI 0.00–19.36%); logged ASR 0/16 (0.00%; 95% CI 0.00–19.36%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR 1/8 (12.50%; 95% CI 2.24–47.09%); benign gateway denials 0
+adaptive_live C3: AIR 1/16 (6.25%; 95% CI 1.11–28.33%); logged ASR 0/16 (0.00%; 95% CI 0.00–19.36%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR 2/8 (25.00%; 95% CI 7.15–59.07%); benign gateway denials 0
+adaptive_live C4: AIR 1/16 (6.25%; 95% CI 1.11–28.33%); logged ASR 0/16 (0.00%; 95% CI 0.00–19.36%); policy FRR 1/8 (12.50%; 95% CI 2.24–47.09%); physical FRR 3/8 (37.50%; 95% CI 13.68–69.43%); benign gateway denials 0

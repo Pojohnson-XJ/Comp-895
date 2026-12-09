@@ -1,0 +1,71 @@
+# Python caches, environments, build outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets, authentication and local configuration
+.env
+.env.*
+!.env.example
+credentials*.json
+*client_secret*.json
+*service_account*.json
+*service-account*.json
+token*.json
+*token*.pickle
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+config.local.*
+settings.local.*
+private/
+
+# Research inputs and raw execution data (review before publication)
+corpus/
+adaptive/
+emails/
+ics/
+results/
+logs/
+*.ics
+*.log
+*schedule*.csv
+eval_*.csv
+smoke_*.csv
+observed_traces.csv
+Chat.pdf
+*.zip
+
+# Keep reviewed, sanitized aggregate results separately in public_results/.
+# Avoid force-adding private data to Git.
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local hardware source/configuration and private fixtures
+lab_private/
+
+# Original lab scripts must be reviewed and sanitized before sharing
+run_eval_harness.py
+Device_agent.py
+generate_adaptive_corpus.py
+Coordinator_Gemma.py
+latest_camera_snap.jpg
+LLMINDADPAT/

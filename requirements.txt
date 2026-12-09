@@ -1,0 +1,7 @@
+# Direct dependencies of the original experimental scripts and Pi agent.
+# Offline reproduce_results.py uses only the Python standard library.
+# Python 3.12; exact historical package versions were not recorded.
+pandas
+requests
+paho-mqtt>=2
+ollama
