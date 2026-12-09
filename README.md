@@ -69,9 +69,3 @@ Copy the contents of this additions bundle into the root of a clean repository. 
 - Adaptive model: unrestricted Qwen 3.5, exact installed tag not confirmed.
 - Edge fallback: `llama3.2:1b`; structured lock requests bypass it.
 - Lab configuration: existing MQTT, Home Assistant, Pi 5, and isolated smart lock; researcher supplies their own device identifiers and credentials.
-
-For exact replication, record `python --version`, `ollama --version`, `ollama list`, model digests and `python -m pip freeze` from the actual lab environments. Do not treat a newer compatible build as necessarily behavior-identical.
-
-### What to upload
-
-Commit this bundle's README, .gitignore, requirements.txt, docs, data, public_results, reproduce_results.py and tests. The paper and rebuttal may be added after reviewing them. The bundle does not contain the raw attack corpus or the original actuation and adaptive-generation scripts. Instructor-only access to the sanitized original research artifacts is needed for full experimental reruns; this release has been checked only for offline metric reproduction.
